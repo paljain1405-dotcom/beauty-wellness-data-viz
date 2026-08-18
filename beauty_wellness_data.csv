@@ -1,0 +1,481 @@
+date,category,region,revenue_000s,marketing_spend_000s,social_engagement_index,customer_satisfaction
+2024-01-01,Skincare,Northeast,113.29,15.01,347.0,4.32
+2024-01-01,Skincare,Midwest,79.66,9.83,227.3,4.37
+2024-01-01,Skincare,South,119.96,16.04,370.9,4.36
+2024-01-01,Skincare,West,81.28,10.87,251.2,4.31
+2024-02-01,Skincare,Northeast,110.32,12.67,291.9,4.08
+2024-02-01,Skincare,Midwest,72.59,8.3,191.3,3.99
+2024-02-01,Skincare,South,130.11,13.55,312.0,4.05
+2024-02-01,Skincare,West,83.48,9.18,211.4,3.99
+2024-03-01,Skincare,Northeast,122.0,15.32,293.1,4.35
+2024-03-01,Skincare,Midwest,79.92,10.03,192.0,4.46
+2024-03-01,Skincare,South,133.55,16.37,313.3,4.31
+2024-03-01,Skincare,West,93.49,11.09,212.2,4.31
+2024-04-01,Skincare,Northeast,136.08,15.63,312.9,4.06
+2024-04-01,Skincare,Midwest,86.2,10.24,205.0,4.04
+2024-04-01,Skincare,South,132.93,16.71,334.5,4.02
+2024-04-01,Skincare,West,93.95,11.32,226.6,4.11
+2024-05-01,Skincare,Northeast,147.6,13.63,510.0,4.12
+2024-05-01,Skincare,Midwest,103.49,8.93,334.1,4.13
+2024-05-01,Skincare,South,156.72,14.57,545.1,4.07
+2024-05-01,Skincare,West,111.31,9.87,369.3,4.13
+2024-06-01,Skincare,Northeast,136.61,13.47,343.2,4.39
+2024-06-01,Skincare,Midwest,86.44,8.82,224.8,4.37
+2024-06-01,Skincare,South,143.48,14.39,366.8,4.29
+2024-06-01,Skincare,West,97.2,9.75,248.5,4.4
+2024-07-01,Skincare,Northeast,138.23,16.06,380.0,4.57
+2024-07-01,Skincare,Midwest,90.58,10.52,248.9,4.49
+2024-07-01,Skincare,South,145.96,17.17,406.2,4.6
+2024-07-01,Skincare,West,105.65,11.63,275.2,4.56
+2024-08-01,Skincare,Northeast,139.74,19.56,454.4,4.29
+2024-08-01,Skincare,Midwest,86.45,12.81,297.7,4.3
+2024-08-01,Skincare,South,144.66,20.91,485.8,4.32
+2024-08-01,Skincare,West,94.88,14.16,329.1,4.26
+2024-09-01,Skincare,Northeast,140.24,19.25,484.5,4.12
+2024-09-01,Skincare,Midwest,86.66,12.61,317.5,4.11
+2024-09-01,Skincare,South,147.82,20.57,517.9,4.09
+2024-09-01,Skincare,West,100.88,13.94,350.9,4.15
+2024-10-01,Skincare,Northeast,147.09,16.8,579.1,4.37
+2024-10-01,Skincare,Midwest,104.63,11.01,379.4,4.5
+2024-10-01,Skincare,South,169.0,17.96,619.0,4.39
+2024-10-01,Skincare,West,115.21,12.17,419.3,4.32
+2024-11-01,Skincare,Northeast,211.8,19.38,650.3,4.39
+2024-11-01,Skincare,Midwest,134.48,12.7,426.0,4.57
+2024-11-01,Skincare,South,205.88,20.72,695.1,4.43
+2024-11-01,Skincare,West,145.8,14.03,470.9,4.44
+2024-12-01,Skincare,Northeast,171.6,22.3,418.8,4.44
+2024-12-01,Skincare,Midwest,113.06,14.61,274.4,4.34
+2024-12-01,Skincare,South,196.63,23.84,447.7,4.3
+2024-12-01,Skincare,West,130.18,16.15,303.3,4.43
+2025-01-01,Skincare,Northeast,128.44,11.0,446.8,4.42
+2025-01-01,Skincare,Midwest,79.17,7.21,292.7,4.31
+2025-01-01,Skincare,South,138.73,11.76,477.6,4.39
+2025-01-01,Skincare,West,92.98,7.96,323.5,4.4
+2025-02-01,Skincare,Northeast,137.53,12.41,478.0,4.35
+2025-02-01,Skincare,Midwest,95.71,8.13,313.2,4.41
+2025-02-01,Skincare,South,138.39,13.27,511.0,4.42
+2025-02-01,Skincare,West,94.6,8.99,346.2,4.42
+2025-03-01,Skincare,Northeast,173.93,21.13,578.8,4.32
+2025-03-01,Skincare,Midwest,109.24,13.84,379.2,4.19
+2025-03-01,Skincare,South,173.6,22.59,618.7,4.19
+2025-03-01,Skincare,West,121.56,15.3,419.1,4.24
+2025-04-01,Skincare,Northeast,162.54,22.28,473.0,4.61
+2025-04-01,Skincare,Midwest,110.32,14.6,309.9,4.43
+2025-04-01,Skincare,South,168.09,23.82,505.6,4.5
+2025-04-01,Skincare,West,117.9,16.14,342.5,4.51
+2025-05-01,Skincare,Northeast,182.71,27.89,651.2,4.26
+2025-05-01,Skincare,Midwest,121.69,18.27,426.6,4.38
+2025-05-01,Skincare,South,203.89,29.81,696.1,4.28
+2025-05-01,Skincare,West,137.9,20.19,471.6,4.36
+2025-06-01,Skincare,Northeast,160.87,19.75,588.1,4.32
+2025-06-01,Skincare,Midwest,106.66,12.94,385.3,4.4
+2025-06-01,Skincare,South,179.0,21.11,628.6,4.43
+2025-06-01,Skincare,West,109.82,14.3,425.8,4.33
+2025-07-01,Skincare,Northeast,178.96,24.67,620.8,4.62
+2025-07-01,Skincare,Midwest,117.51,16.16,406.7,4.48
+2025-07-01,Skincare,South,194.59,26.37,663.6,4.46
+2025-07-01,Skincare,West,125.37,17.86,449.5,4.47
+2025-08-01,Skincare,Northeast,182.79,20.16,356.0,4.22
+2025-08-01,Skincare,Midwest,112.62,13.21,233.2,4.23
+2025-08-01,Skincare,South,175.46,21.55,380.5,4.37
+2025-08-01,Skincare,West,121.46,14.6,257.8,4.26
+2025-09-01,Skincare,Northeast,171.13,21.11,377.1,4.42
+2025-09-01,Skincare,Midwest,121.51,13.83,247.0,4.48
+2025-09-01,Skincare,South,167.81,22.57,403.1,4.46
+2025-09-01,Skincare,West,120.42,15.29,273.0,4.49
+2025-10-01,Skincare,Northeast,176.69,14.16,626.9,4.38
+2025-10-01,Skincare,Midwest,108.03,9.28,410.8,4.32
+2025-10-01,Skincare,South,181.62,15.14,670.2,4.3
+2025-10-01,Skincare,West,134.27,10.26,454.0,4.35
+2025-11-01,Skincare,Northeast,238.87,32.33,717.3,4.54
+2025-11-01,Skincare,Midwest,135.49,21.18,470.0,4.46
+2025-11-01,Skincare,South,247.29,34.56,766.8,4.45
+2025-11-01,Skincare,West,162.27,23.41,519.5,4.53
+2025-12-01,Skincare,Northeast,225.83,26.1,646.1,4.28
+2025-12-01,Skincare,Midwest,159.23,17.1,423.3,4.27
+2025-12-01,Skincare,South,239.58,27.9,690.7,4.35
+2025-12-01,Skincare,West,174.73,18.9,467.9,4.27
+2024-01-01,Haircare,Northeast,72.81,9.11,146.5,4.02
+2024-01-01,Haircare,Midwest,47.46,5.97,96.0,4.03
+2024-01-01,Haircare,South,77.57,9.74,156.6,4.08
+2024-01-01,Haircare,West,55.63,6.6,106.1,3.99
+2024-02-01,Haircare,Northeast,76.86,11.09,177.9,3.73
+2024-02-01,Haircare,Midwest,49.38,7.27,116.5,3.73
+2024-02-01,Haircare,South,79.33,11.85,190.2,3.8
+2024-02-01,Haircare,West,55.82,8.03,128.8,3.72
+2024-03-01,Haircare,Northeast,77.56,10.55,234.6,4.07
+2024-03-01,Haircare,Midwest,54.13,6.91,153.7,4.13
+2024-03-01,Haircare,South,85.68,11.27,250.8,4.1
+2024-03-01,Haircare,West,61.06,7.64,169.9,4.07
+2024-04-01,Haircare,Northeast,81.96,11.11,190.5,4.06
+2024-04-01,Haircare,Midwest,54.69,7.28,124.8,4.02
+2024-04-01,Haircare,South,87.12,11.88,203.6,4.0
+2024-04-01,Haircare,West,58.2,8.05,137.9,4.01
+2024-05-01,Haircare,Northeast,83.92,10.86,212.3,4.08
+2024-05-01,Haircare,Midwest,59.94,7.12,139.1,4.18
+2024-05-01,Haircare,South,95.8,11.61,226.9,4.17
+2024-05-01,Haircare,West,63.28,7.87,153.7,4.09
+2024-06-01,Haircare,Northeast,75.86,8.7,238.7,3.93
+2024-06-01,Haircare,Midwest,52.25,5.7,156.4,3.92
+2024-06-01,Haircare,South,81.1,9.3,255.2,3.96
+2024-06-01,Haircare,West,57.37,6.3,172.9,3.92
+2024-07-01,Haircare,Northeast,72.33,6.6,244.2,4.01
+2024-07-01,Haircare,Midwest,48.85,4.32,160.0,4.07
+2024-07-01,Haircare,South,83.09,7.05,261.1,4.16
+2024-07-01,Haircare,West,57.5,4.78,176.9,4.08
+2024-08-01,Haircare,Northeast,80.04,6.38,194.1,3.86
+2024-08-01,Haircare,Midwest,52.85,4.18,127.2,3.98
+2024-08-01,Haircare,South,84.1,6.82,207.5,3.92
+2024-08-01,Haircare,West,58.8,4.62,140.5,3.88
+2024-09-01,Haircare,Northeast,80.54,6.85,207.2,4.08
+2024-09-01,Haircare,Midwest,55.78,4.49,135.8,4.1
+2024-09-01,Haircare,South,93.42,7.33,221.5,4.01
+2024-09-01,Haircare,West,60.3,4.96,150.1,4.06
+2024-10-01,Haircare,Northeast,81.27,8.83,183.3,3.9
+2024-10-01,Haircare,Midwest,56.42,5.78,120.1,3.94
+2024-10-01,Haircare,South,96.24,9.44,195.9,4.02
+2024-10-01,Haircare,West,66.76,6.39,132.7,3.9
+2024-11-01,Haircare,Northeast,93.25,14.15,290.6,4.22
+2024-11-01,Haircare,Midwest,67.54,9.27,190.4,4.1
+2024-11-01,Haircare,South,98.02,15.13,310.6,4.19
+2024-11-01,Haircare,West,70.96,10.25,210.4,4.19
+2024-12-01,Haircare,Northeast,95.45,8.01,287.3,3.96
+2024-12-01,Haircare,Midwest,61.4,5.25,188.2,3.99
+2024-12-01,Haircare,South,97.65,8.56,307.1,3.95
+2024-12-01,Haircare,West,69.44,5.8,208.0,3.99
+2025-01-01,Haircare,Northeast,76.97,9.36,174.8,3.84
+2025-01-01,Haircare,Midwest,52.85,6.13,114.5,3.89
+2025-01-01,Haircare,South,85.03,10.01,186.9,3.88
+2025-01-01,Haircare,West,59.54,6.78,126.6,3.97
+2025-02-01,Haircare,Northeast,74.75,6.51,134.1,4.26
+2025-02-01,Haircare,Midwest,45.9,4.27,87.9,4.23
+2025-02-01,Haircare,South,81.19,6.96,143.3,4.11
+2025-02-01,Haircare,West,50.27,4.72,97.1,4.09
+2025-03-01,Haircare,Northeast,86.67,9.44,235.7,4.09
+2025-03-01,Haircare,Midwest,49.68,6.18,154.4,4.15
+2025-03-01,Haircare,South,88.32,10.09,252.0,4.16
+2025-03-01,Haircare,West,54.05,6.83,170.7,4.15
+2025-04-01,Haircare,Northeast,78.7,6.62,153.6,4.1
+2025-04-01,Haircare,Midwest,49.77,4.34,100.6,4.1
+2025-04-01,Haircare,South,82.7,7.07,164.2,4.2
+2025-04-01,Haircare,West,53.95,4.79,111.2,4.18
+2025-05-01,Haircare,Northeast,90.62,8.41,175.1,3.88
+2025-05-01,Haircare,Midwest,58.31,5.51,114.7,3.87
+2025-05-01,Haircare,South,104.93,8.99,187.2,3.93
+2025-05-01,Haircare,West,64.06,6.09,126.8,3.94
+2025-06-01,Haircare,Northeast,81.73,11.39,237.8,3.99
+2025-06-01,Haircare,Midwest,54.11,7.46,155.8,3.9
+2025-06-01,Haircare,South,83.85,12.18,254.2,4.09
+2025-06-01,Haircare,West,64.44,8.25,172.2,4.0
+2025-07-01,Haircare,Northeast,86.47,10.07,221.2,4.05
+2025-07-01,Haircare,Midwest,53.28,6.59,144.9,4.11
+2025-07-01,Haircare,South,90.09,10.76,236.4,4.03
+2025-07-01,Haircare,West,61.31,7.29,160.2,4.04
+2025-08-01,Haircare,Northeast,92.44,12.46,230.2,4.14
+2025-08-01,Haircare,Midwest,64.05,8.17,150.8,4.21
+2025-08-01,Haircare,South,94.42,13.32,246.1,4.17
+2025-08-01,Haircare,West,64.39,9.02,166.7,4.11
+2025-09-01,Haircare,Northeast,84.45,9.39,284.6,4.36
+2025-09-01,Haircare,Midwest,57.08,6.15,186.4,4.31
+2025-09-01,Haircare,South,93.36,10.03,304.2,4.29
+2025-09-01,Haircare,West,64.9,6.8,206.1,4.29
+2025-10-01,Haircare,Northeast,85.16,7.66,205.5,4.08
+2025-10-01,Haircare,Midwest,58.25,5.02,134.6,3.99
+2025-10-01,Haircare,South,93.55,8.19,219.6,4.08
+2025-10-01,Haircare,West,58.91,5.54,148.8,4.07
+2025-11-01,Haircare,Northeast,100.11,10.99,256.5,4.14
+2025-11-01,Haircare,Midwest,70.88,7.2,168.1,4.09
+2025-11-01,Haircare,South,117.39,11.75,274.2,4.05
+2025-11-01,Haircare,West,77.33,7.96,185.8,4.08
+2025-12-01,Haircare,Northeast,112.12,11.16,214.3,4.03
+2025-12-01,Haircare,Midwest,72.98,7.31,140.4,4.0
+2025-12-01,Haircare,South,117.66,11.93,229.1,4.13
+2025-12-01,Haircare,West,70.33,8.08,155.2,4.02
+2024-01-01,Makeup,Northeast,81.59,11.11,253.3,3.99
+2024-01-01,Makeup,Midwest,52.86,7.28,166.0,4.01
+2024-01-01,Makeup,South,89.96,11.87,270.8,4.03
+2024-01-01,Makeup,West,59.01,8.04,183.5,4.0
+2024-02-01,Makeup,Northeast,76.97,6.96,223.7,4.09
+2024-02-01,Makeup,Midwest,51.59,4.56,146.6,3.97
+2024-02-01,Makeup,South,85.24,7.44,239.2,3.96
+2024-02-01,Makeup,West,50.6,5.04,162.0,3.93
+2024-03-01,Makeup,Northeast,79.41,10.37,196.3,3.99
+2024-03-01,Makeup,Midwest,53.06,6.8,128.6,3.89
+2024-03-01,Makeup,South,84.59,11.09,209.8,4.04
+2024-03-01,Makeup,West,53.41,7.51,142.1,4.05
+2024-04-01,Makeup,Northeast,88.41,10.83,223.5,4.0
+2024-04-01,Makeup,Midwest,56.45,7.1,146.4,3.95
+2024-04-01,Makeup,South,96.94,11.58,238.9,3.94
+2024-04-01,Makeup,West,63.74,7.84,161.9,3.96
+2024-05-01,Makeup,Northeast,97.71,10.27,291.4,4.05
+2024-05-01,Makeup,Midwest,63.57,6.73,190.9,4.12
+2024-05-01,Makeup,South,108.79,10.98,311.5,4.05
+2024-05-01,Makeup,West,74.02,7.44,211.0,4.17
+2024-06-01,Makeup,Northeast,81.5,8.57,200.4,4.41
+2024-06-01,Makeup,Midwest,58.99,5.61,131.3,4.33
+2024-06-01,Makeup,South,94.84,9.16,214.2,4.28
+2024-06-01,Makeup,West,69.75,6.2,145.1,4.34
+2024-07-01,Makeup,Northeast,83.53,11.11,266.7,4.18
+2024-07-01,Makeup,Midwest,60.77,7.28,174.7,4.23
+2024-07-01,Makeup,South,98.08,11.87,285.1,4.13
+2024-07-01,Makeup,West,59.99,8.04,193.1,4.15
+2024-08-01,Makeup,Northeast,85.31,10.42,202.5,4.19
+2024-08-01,Makeup,Midwest,53.97,6.83,132.7,4.13
+2024-08-01,Makeup,South,94.8,11.14,216.5,4.22
+2024-08-01,Makeup,West,58.96,7.55,146.6,4.15
+2024-09-01,Makeup,Northeast,83.19,8.04,204.4,4.29
+2024-09-01,Makeup,Midwest,49.1,5.27,133.9,4.3
+2024-09-01,Makeup,South,88.98,8.6,218.5,4.34
+2024-09-01,Makeup,West,65.34,5.82,148.0,4.36
+2024-10-01,Makeup,Northeast,92.79,7.23,268.8,3.89
+2024-10-01,Makeup,Midwest,55.15,4.74,176.1,3.88
+2024-10-01,Makeup,South,90.64,7.73,287.4,3.88
+2024-10-01,Makeup,West,59.52,5.24,194.7,3.86
+2024-11-01,Makeup,Northeast,107.65,13.0,205.8,4.04
+2024-11-01,Makeup,Midwest,63.7,8.52,134.8,4.02
+2024-11-01,Makeup,South,122.05,13.9,220.0,3.86
+2024-11-01,Makeup,West,77.67,9.41,149.0,3.95
+2024-12-01,Makeup,Northeast,104.85,12.64,239.8,4.0
+2024-12-01,Makeup,Midwest,68.13,8.28,157.1,3.88
+2024-12-01,Makeup,South,105.77,13.51,256.3,3.96
+2024-12-01,Makeup,West,69.61,9.15,173.6,3.97
+2025-01-01,Makeup,Northeast,74.28,9.84,226.0,4.05
+2025-01-01,Makeup,Midwest,47.25,6.45,148.0,4.02
+2025-01-01,Makeup,South,82.48,10.52,241.5,3.98
+2025-01-01,Makeup,West,55.29,7.13,163.6,3.93
+2025-02-01,Makeup,Northeast,77.41,10.93,181.5,3.95
+2025-02-01,Makeup,Midwest,48.94,7.16,118.9,4.05
+2025-02-01,Makeup,South,80.79,11.68,194.0,4.11
+2025-02-01,Makeup,West,52.88,7.91,131.4,4.11
+2025-03-01,Makeup,Northeast,85.19,11.39,170.3,4.09
+2025-03-01,Makeup,Midwest,56.15,7.46,111.6,4.04
+2025-03-01,Makeup,South,89.87,12.17,182.1,4.03
+2025-03-01,Makeup,West,62.54,8.24,123.3,3.95
+2025-04-01,Makeup,Northeast,78.64,7.05,233.3,4.18
+2025-04-01,Makeup,Midwest,50.37,4.62,152.8,4.12
+2025-04-01,Makeup,South,84.65,7.54,249.4,4.11
+2025-04-01,Makeup,West,57.83,5.11,168.9,4.08
+2025-05-01,Makeup,Northeast,100.04,9.35,179.8,4.17
+2025-05-01,Makeup,Midwest,69.2,6.13,117.8,4.17
+2025-05-01,Makeup,South,98.06,10.0,192.2,4.06
+2025-05-01,Makeup,West,69.92,6.77,130.2,4.12
+2025-06-01,Makeup,Northeast,83.99,7.39,227.7,3.87
+2025-06-01,Makeup,Midwest,54.32,4.84,149.2,3.87
+2025-06-01,Makeup,South,88.44,7.9,243.4,3.99
+2025-06-01,Makeup,West,59.98,5.35,164.9,4.07
+2025-07-01,Makeup,Northeast,83.84,11.27,180.3,4.08
+2025-07-01,Makeup,Midwest,61.98,7.38,118.1,4.07
+2025-07-01,Makeup,South,95.95,12.04,192.7,4.04
+2025-07-01,Makeup,West,62.06,8.16,130.6,4.17
+2025-08-01,Makeup,Northeast,83.01,7.87,238.6,4.37
+2025-08-01,Makeup,Midwest,54.37,5.16,156.3,4.24
+2025-08-01,Makeup,South,84.03,8.42,255.0,4.31
+2025-08-01,Makeup,West,58.46,5.7,172.8,4.35
+2025-09-01,Makeup,Northeast,86.04,11.88,237.8,3.9
+2025-09-01,Makeup,Midwest,56.98,7.78,155.8,3.87
+2025-09-01,Makeup,South,89.71,12.69,254.2,3.77
+2025-09-01,Makeup,West,61.99,8.6,172.2,3.86
+2025-10-01,Makeup,Northeast,80.73,12.16,155.9,3.91
+2025-10-01,Makeup,Midwest,55.2,7.97,102.1,3.89
+2025-10-01,Makeup,South,90.3,13.0,166.6,3.86
+2025-10-01,Makeup,West,63.4,8.8,112.9,3.83
+2025-11-01,Makeup,Northeast,107.81,10.27,210.4,3.96
+2025-11-01,Makeup,Midwest,73.53,6.73,137.8,3.94
+2025-11-01,Makeup,South,113.38,10.98,224.9,3.96
+2025-11-01,Makeup,West,81.86,7.44,152.3,3.99
+2025-12-01,Makeup,Northeast,111.98,15.85,297.1,3.88
+2025-12-01,Makeup,Midwest,71.61,10.39,194.7,3.9
+2025-12-01,Makeup,South,130.28,16.94,317.6,3.81
+2025-12-01,Makeup,West,79.38,11.48,215.2,3.9
+2024-01-01,Fragrance,Northeast,40.13,4.1,82.9,3.93
+2024-01-01,Fragrance,Midwest,26.67,2.69,54.3,3.93
+2024-01-01,Fragrance,South,45.27,4.38,88.6,3.98
+2024-01-01,Fragrance,West,32.62,2.97,60.0,3.92
+2024-02-01,Fragrance,Northeast,39.55,6.05,101.6,4.04
+2024-02-01,Fragrance,Midwest,27.31,3.96,66.6,4.04
+2024-02-01,Fragrance,South,44.77,6.47,108.6,4.14
+2024-02-01,Fragrance,West,29.22,4.38,73.6,3.99
+2024-03-01,Fragrance,Northeast,45.08,5.74,97.7,3.94
+2024-03-01,Fragrance,Midwest,27.01,3.76,64.0,3.99
+2024-03-01,Fragrance,South,44.59,6.14,104.4,4.0
+2024-03-01,Fragrance,West,31.14,4.16,70.7,3.89
+2024-04-01,Fragrance,Northeast,46.45,4.11,144.2,4.3
+2024-04-01,Fragrance,Midwest,31.56,2.7,94.5,4.34
+2024-04-01,Fragrance,South,52.25,4.4,154.2,4.42
+2024-04-01,Fragrance,West,34.24,2.98,104.4,4.28
+2024-05-01,Fragrance,Northeast,45.32,6.05,115.4,3.95
+2024-05-01,Fragrance,Midwest,30.3,3.96,75.6,4.0
+2024-05-01,Fragrance,South,54.47,6.46,123.4,3.91
+2024-05-01,Fragrance,West,32.85,4.38,83.6,3.99
+2024-06-01,Fragrance,Northeast,47.16,4.55,139.6,4.38
+2024-06-01,Fragrance,Midwest,31.18,2.98,91.5,4.35
+2024-06-01,Fragrance,South,51.35,4.86,149.2,4.39
+2024-06-01,Fragrance,West,35.21,3.29,101.1,4.36
+2024-07-01,Fragrance,Northeast,45.01,4.59,126.0,4.05
+2024-07-01,Fragrance,Midwest,29.1,3.01,82.6,4.14
+2024-07-01,Fragrance,South,47.78,4.91,134.7,4.07
+2024-07-01,Fragrance,West,30.37,3.32,91.3,4.11
+2024-08-01,Fragrance,Northeast,46.82,6.24,90.4,4.45
+2024-08-01,Fragrance,Midwest,30.26,4.09,59.2,4.39
+2024-08-01,Fragrance,South,50.76,6.67,96.6,4.38
+2024-08-01,Fragrance,West,32.97,4.52,65.5,4.38
+2024-09-01,Fragrance,Northeast,49.78,4.02,124.2,3.82
+2024-09-01,Fragrance,Midwest,30.43,2.64,81.4,3.91
+2024-09-01,Fragrance,South,53.97,4.3,132.8,3.89
+2024-09-01,Fragrance,West,33.64,2.91,90.0,3.99
+2024-10-01,Fragrance,Northeast,40.28,3.84,122.3,3.76
+2024-10-01,Fragrance,Midwest,27.78,2.52,80.1,3.69
+2024-10-01,Fragrance,South,42.59,4.11,130.8,3.76
+2024-10-01,Fragrance,West,31.2,2.78,88.6,3.72
+2024-11-01,Fragrance,Northeast,63.44,6.85,138.8,3.9
+2024-11-01,Fragrance,Midwest,41.24,4.49,90.9,3.91
+2024-11-01,Fragrance,South,64.53,7.33,148.4,3.96
+2024-11-01,Fragrance,West,45.87,4.96,100.5,3.95
+2024-12-01,Fragrance,Northeast,60.94,7.96,177.2,4.18
+2024-12-01,Fragrance,Midwest,39.23,5.21,116.1,4.15
+2024-12-01,Fragrance,South,63.28,8.51,189.4,4.19
+2024-12-01,Fragrance,West,41.86,5.76,128.3,4.21
+2025-01-01,Fragrance,Northeast,42.54,3.48,107.6,3.8
+2025-01-01,Fragrance,Midwest,26.48,2.28,70.5,3.74
+2025-01-01,Fragrance,South,43.19,3.72,115.0,3.71
+2025-01-01,Fragrance,West,27.91,2.52,77.9,3.87
+2025-02-01,Fragrance,Northeast,41.36,5.79,79.8,4.11
+2025-02-01,Fragrance,Midwest,28.19,3.79,52.3,4.06
+2025-02-01,Fragrance,South,48.76,6.19,85.3,4.16
+2025-02-01,Fragrance,West,30.88,4.19,57.8,4.12
+2025-03-01,Fragrance,Northeast,44.8,4.02,106.9,3.73
+2025-03-01,Fragrance,Midwest,32.77,2.63,70.0,3.78
+2025-03-01,Fragrance,South,48.74,4.3,114.3,3.77
+2025-03-01,Fragrance,West,35.68,2.91,77.4,3.79
+2025-04-01,Fragrance,Northeast,48.17,6.03,140.4,3.98
+2025-04-01,Fragrance,Midwest,31.75,3.95,92.0,3.93
+2025-04-01,Fragrance,South,52.33,6.44,150.1,3.96
+2025-04-01,Fragrance,West,36.47,4.37,101.7,3.92
+2025-05-01,Fragrance,Northeast,55.19,4.86,106.8,4.06
+2025-05-01,Fragrance,Midwest,36.65,3.18,70.0,4.1
+2025-05-01,Fragrance,South,61.84,5.19,114.2,4.05
+2025-05-01,Fragrance,West,40.99,3.52,77.3,4.19
+2025-06-01,Fragrance,Northeast,50.86,4.87,162.2,4.12
+2025-06-01,Fragrance,Midwest,34.08,3.19,106.3,4.06
+2025-06-01,Fragrance,South,53.72,5.21,173.4,4.03
+2025-06-01,Fragrance,West,37.36,3.53,117.5,4.15
+2025-07-01,Fragrance,Northeast,46.21,4.77,106.2,4.34
+2025-07-01,Fragrance,Midwest,32.02,3.13,69.6,4.26
+2025-07-01,Fragrance,South,51.06,5.1,113.5,4.28
+2025-07-01,Fragrance,West,32.93,3.46,76.9,4.33
+2025-08-01,Fragrance,Northeast,51.53,7.0,101.9,3.88
+2025-08-01,Fragrance,Midwest,31.08,4.59,66.8,3.83
+2025-08-01,Fragrance,South,53.04,7.48,109.0,3.83
+2025-08-01,Fragrance,West,34.46,5.07,73.8,3.78
+2025-09-01,Fragrance,Northeast,48.7,4.6,142.6,4.08
+2025-09-01,Fragrance,Midwest,32.37,3.01,93.4,4.14
+2025-09-01,Fragrance,South,49.77,4.91,152.5,4.17
+2025-09-01,Fragrance,West,32.44,3.33,103.3,4.28
+2025-10-01,Fragrance,Northeast,46.53,6.86,113.0,4.04
+2025-10-01,Fragrance,Midwest,31.6,4.49,74.0,4.08
+2025-10-01,Fragrance,South,46.49,7.33,120.7,4.08
+2025-10-01,Fragrance,West,35.6,4.97,81.8,4.14
+2025-11-01,Fragrance,Northeast,59.2,4.95,169.8,4.1
+2025-11-01,Fragrance,Midwest,39.89,3.24,111.2,4.02
+2025-11-01,Fragrance,South,66.75,5.29,181.5,4.01
+2025-11-01,Fragrance,West,42.98,3.59,122.9,3.99
+2025-12-01,Fragrance,Northeast,62.85,7.16,190.0,4.04
+2025-12-01,Fragrance,Midwest,40.13,4.69,124.5,3.94
+2025-12-01,Fragrance,South,67.66,7.65,203.1,4.06
+2025-12-01,Fragrance,West,45.98,5.18,137.6,3.9
+2024-01-01,Wellness & Self-Care,Northeast,28.04,2.41,56.9,4.28
+2024-01-01,Wellness & Self-Care,Midwest,18.02,1.58,37.3,4.28
+2024-01-01,Wellness & Self-Care,South,27.99,2.58,60.8,4.42
+2024-01-01,Wellness & Self-Care,West,19.3,1.75,41.2,4.34
+2024-02-01,Wellness & Self-Care,Northeast,28.78,3.84,83.2,4.42
+2024-02-01,Wellness & Self-Care,Midwest,17.34,2.51,54.5,4.48
+2024-02-01,Wellness & Self-Care,South,29.31,4.1,89.0,4.48
+2024-02-01,Wellness & Self-Care,West,19.5,2.78,60.3,4.37
+2024-03-01,Wellness & Self-Care,Northeast,31.22,2.74,97.9,4.19
+2024-03-01,Wellness & Self-Care,Midwest,20.77,1.79,64.2,4.2
+2024-03-01,Wellness & Self-Care,South,35.62,2.93,104.7,4.2
+2024-03-01,Wellness & Self-Care,West,22.44,1.98,70.9,4.23
+2024-04-01,Wellness & Self-Care,Northeast,31.35,4.33,104.6,4.23
+2024-04-01,Wellness & Self-Care,Midwest,20.66,2.84,68.5,4.17
+2024-04-01,Wellness & Self-Care,South,33.69,4.63,111.8,4.17
+2024-04-01,Wellness & Self-Care,West,21.97,3.14,75.8,4.09
+2024-05-01,Wellness & Self-Care,Northeast,36.53,4.02,104.7,4.16
+2024-05-01,Wellness & Self-Care,Midwest,26.17,2.63,68.6,4.27
+2024-05-01,Wellness & Self-Care,South,38.97,4.3,111.9,4.34
+2024-05-01,Wellness & Self-Care,West,28.21,2.91,75.8,4.21
+2024-06-01,Wellness & Self-Care,Northeast,26.51,2.3,73.5,4.61
+2024-06-01,Wellness & Self-Care,Midwest,19.15,1.5,48.2,4.82
+2024-06-01,Wellness & Self-Care,South,31.67,2.45,78.6,4.72
+2024-06-01,Wellness & Self-Care,West,20.81,1.66,53.3,4.74
+2024-07-01,Wellness & Self-Care,Northeast,33.43,3.34,122.8,4.38
+2024-07-01,Wellness & Self-Care,Midwest,21.05,2.19,80.4,4.39
+2024-07-01,Wellness & Self-Care,South,35.39,3.58,131.3,4.34
+2024-07-01,Wellness & Self-Care,West,25.14,2.42,88.9,4.46
+2024-08-01,Wellness & Self-Care,Northeast,34.53,4.68,90.2,4.1
+2024-08-01,Wellness & Self-Care,Midwest,24.07,3.06,59.1,4.07
+2024-08-01,Wellness & Self-Care,South,38.59,5.0,96.4,4.05
+2024-08-01,Wellness & Self-Care,West,25.4,3.39,65.3,4.13
+2024-09-01,Wellness & Self-Care,Northeast,33.03,4.83,93.3,4.48
+2024-09-01,Wellness & Self-Care,Midwest,21.56,3.16,61.1,4.39
+2024-09-01,Wellness & Self-Care,South,35.17,5.16,99.7,4.44
+2024-09-01,Wellness & Self-Care,West,23.75,3.49,67.5,4.42
+2024-10-01,Wellness & Self-Care,Northeast,33.76,4.36,97.0,4.22
+2024-10-01,Wellness & Self-Care,Midwest,22.61,2.86,63.6,4.3
+2024-10-01,Wellness & Self-Care,South,37.53,4.66,103.7,4.31
+2024-10-01,Wellness & Self-Care,West,25.03,3.16,70.3,4.26
+2024-11-01,Wellness & Self-Care,Northeast,47.92,5.66,109.4,4.69
+2024-11-01,Wellness & Self-Care,Midwest,30.39,3.71,71.7,4.67
+2024-11-01,Wellness & Self-Care,South,50.05,6.05,116.9,4.66
+2024-11-01,Wellness & Self-Care,West,35.15,4.1,79.2,4.78
+2024-12-01,Wellness & Self-Care,Northeast,47.5,5.97,140.8,4.23
+2024-12-01,Wellness & Self-Care,Midwest,34.31,3.91,92.3,4.12
+2024-12-01,Wellness & Self-Care,South,53.65,6.38,150.5,4.23
+2024-12-01,Wellness & Self-Care,West,35.0,4.32,102.0,4.13
+2025-01-01,Wellness & Self-Care,Northeast,35.72,3.42,94.2,4.16
+2025-01-01,Wellness & Self-Care,Midwest,23.59,2.24,61.7,4.12
+2025-01-01,Wellness & Self-Care,South,38.63,3.66,100.7,4.24
+2025-01-01,Wellness & Self-Care,West,23.77,2.48,68.2,4.22
+2025-02-01,Wellness & Self-Care,Northeast,43.06,6.04,126.5,4.19
+2025-02-01,Wellness & Self-Care,Midwest,25.7,3.96,82.9,4.17
+2025-02-01,Wellness & Self-Care,South,44.1,6.45,135.3,4.17
+2025-02-01,Wellness & Self-Care,West,29.85,4.37,91.6,4.12
+2025-03-01,Wellness & Self-Care,Northeast,42.8,3.83,123.3,4.2
+2025-03-01,Wellness & Self-Care,Midwest,30.15,2.51,80.8,4.17
+2025-03-01,Wellness & Self-Care,South,45.08,4.09,131.8,4.12
+2025-03-01,Wellness & Self-Care,West,33.48,2.77,89.3,4.15
+2025-04-01,Wellness & Self-Care,Northeast,50.78,4.36,166.0,4.4
+2025-04-01,Wellness & Self-Care,Midwest,34.03,2.85,108.7,4.46
+2025-04-01,Wellness & Self-Care,South,52.29,4.66,177.4,4.34
+2025-04-01,Wellness & Self-Care,West,33.89,3.15,120.2,4.43
+2025-05-01,Wellness & Self-Care,Northeast,49.56,6.05,143.8,4.07
+2025-05-01,Wellness & Self-Care,Midwest,32.58,3.96,94.2,4.02
+2025-05-01,Wellness & Self-Care,South,54.93,6.47,153.7,4.01
+2025-05-01,Wellness & Self-Care,West,36.28,4.38,104.1,4.04
+2025-06-01,Wellness & Self-Care,Northeast,47.87,4.01,127.4,4.45
+2025-06-01,Wellness & Self-Care,Midwest,30.74,2.63,83.5,4.5
+2025-06-01,Wellness & Self-Care,South,52.27,4.29,136.2,4.52
+2025-06-01,Wellness & Self-Care,West,33.9,2.91,92.3,4.54
+2025-07-01,Wellness & Self-Care,Northeast,51.38,4.95,154.5,4.42
+2025-07-01,Wellness & Self-Care,Midwest,34.3,3.24,101.2,4.42
+2025-07-01,Wellness & Self-Care,South,57.5,5.29,165.2,4.46
+2025-07-01,Wellness & Self-Care,West,38.75,3.58,111.9,4.46
+2025-08-01,Wellness & Self-Care,Northeast,49.58,5.77,116.7,4.08
+2025-08-01,Wellness & Self-Care,Midwest,36.23,3.78,76.5,4.11
+2025-08-01,Wellness & Self-Care,South,55.22,6.17,124.8,4.13
+2025-08-01,Wellness & Self-Care,West,37.95,4.18,84.5,4.04
+2025-09-01,Wellness & Self-Care,Northeast,52.44,6.69,113.1,4.3
+2025-09-01,Wellness & Self-Care,Midwest,34.73,4.38,74.1,4.36
+2025-09-01,Wellness & Self-Care,South,57.81,7.15,120.9,4.23
+2025-09-01,Wellness & Self-Care,West,33.88,4.85,81.9,4.35
+2025-10-01,Wellness & Self-Care,Northeast,52.95,5.48,141.8,4.35
+2025-10-01,Wellness & Self-Care,Midwest,33.17,3.59,92.9,4.19
+2025-10-01,Wellness & Self-Care,South,54.19,5.86,151.6,4.34
+2025-10-01,Wellness & Self-Care,West,35.31,3.97,102.7,4.33
+2025-11-01,Wellness & Self-Care,Northeast,77.17,6.46,217.4,4.43
+2025-11-01,Wellness & Self-Care,Midwest,48.2,4.23,142.4,4.39
+2025-11-01,Wellness & Self-Care,South,77.33,6.9,232.4,4.39
+2025-11-01,Wellness & Self-Care,West,52.96,4.68,157.4,4.52
+2025-12-01,Wellness & Self-Care,Northeast,69.15,7.97,236.9,4.16
+2025-12-01,Wellness & Self-Care,Midwest,45.42,5.22,155.2,4.2
+2025-12-01,Wellness & Self-Care,South,78.01,8.52,253.2,4.08
+2025-12-01,Wellness & Self-Care,West,55.89,5.77,171.5,4.08
